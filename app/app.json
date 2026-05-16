@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "Troubleshoot Assistant",
+    "slug": "troubleshoot-assistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "scheme": "troubleshoot",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1F2937"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.troubleshootassistant"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1F2937"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.yourcompany.troubleshootassistant"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://troubleshoot.app"
+        }
+      ],
+      [
+        "expo-sqlite",
+        {
+          "enableFTS": true
+        }
+      ],
+      "expo-secure-store",
+      "expo-notifications"
+    ],
+    "extra": {
+      "router": {
+        "origin": "https://troubleshoot.app"
+      },
+      "apiUrl": "http://192.168.1.103:3001/v1",
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}
