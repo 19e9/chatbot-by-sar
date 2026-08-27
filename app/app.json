@@ -49,7 +49,7 @@
       "router": {
         "origin": "https://troubleshoot.app"
       },
-      "apiUrl": "http://192.168.1.103:3001/v1",
+      "apiUrl": "http://[IP_ADDRESS]/v1",
       "eas": {
         "projectId": "your-project-id"
       }
